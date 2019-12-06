@@ -13,6 +13,7 @@
 | [Atlassian](https://www.atlassian.com/) | 🖼 | [SourceTree](#sourcetree) | Git GUI tool | GIT을 GUI로 사용자가 더 쉽게 사용할 수 있도록 하는 프로그램 | [홈페이지](https://www.sourcetreeapp.com/) |
 | Fork Dev | 🐧🖼 | Fork | Git Gui Tool | Git Branch를 쉽게 파악하며 버전관리 | [홈페이지](https://forkapp.io/) |
 |[Dev-C++](https://sourceforge.net/projects/orwelldevcpp/)|🖼|[Dev-C++](#devc++)|C,C++통합개발환경|프리웨어, 디버깅, gcc확장가능|[Download](https://sourceforge.net/projects/orwelldevcpp/)|
+|[Wox](http://www.wox.one/)|🖼|[Wox](#Wox)|런처|파일 및 폴더 탐색, 웹 서칭, 시스템 명령 실행이 가능한 런처 프로그램| [Download](https://github.com/Wox-launcher/Wox/releases)|
 
 
 ## Visual Studio Code
@@ -80,4 +81,9 @@ Git을 사용하시는 분들은 이 프로그램을 통해 브랜치 기준의 
 
 [설명출처](https://ko.wikipedia.org/wiki/Dev-C%2B%2B)
 
+## Wox
+
+Wox는 윈도우용 퀵 런쳐입니다. 오픈소스 프로젝트로 개발되었으며 Github에 저장소가 있습니다.
+컴퓨터의 파일 및 디렉토리를 빠르게 찾을 수 있게 도와주고, 웹 검색도 가능합니다.
+여러 플러그인도 존재해 다양하게 사용 할 수 있습니다.
 
